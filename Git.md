@@ -1,4 +1,10 @@
-## Überprüfung, ob Email & Name richtig konfiguriert sind:
+## Email & Namen konfigurieren:
+```PowerShell
+git config --global user.name "Erika Musterfrau" 
+git config --global user.email e.musterfrau@oth-aw.de
+```
+
+### Überprüfung, ob Email & Name richtig konfiguriert sind:
 
 Folgenden Befehl in die PowerShell/Bash eingeben:
 ```PowerShell
