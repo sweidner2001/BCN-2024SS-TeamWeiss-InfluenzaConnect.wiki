@@ -19,3 +19,8 @@ Date:   Mon Jun 3 19:27:39 2024 +0200
 ```
 
 Hier kann man die hinterlegte Email, sowie den Namen rauslesen.
+
+
+# Troubleshooting
+[Oh Shit Git](https://ohshitgit.com/en)
+
