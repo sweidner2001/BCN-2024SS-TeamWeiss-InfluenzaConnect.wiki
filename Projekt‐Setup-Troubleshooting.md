@@ -30,7 +30,7 @@ Fehler der Form: _Failing command: /mnt/c/Users/sebas/Documents/Projekte/BCN-202
 1. Docker Desktop muss evtl. gestartet sein, damit das Projekt-Setup funktioniert
 1. In Docker Desktop muss WSL aktiviert sein / auf Ubuntu gesetzt sein
 ![image](https://github.com/sweidner2001/BCN-2024SS-TeamWeiss-InfluenzaConnect/assets/67543723/e80cd17f-16de-4c32-941e-f2e84d89ed5c)
-1. evtl. kann man noch `sudo groupadd docker` probieren - haben wie aber nicht gemacht.
+1. evtl. kann man noch bei den Fehler _permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get "http://%2Fvar%2Frun%2Fdocker.sock/v1.45/containers/json? ..._ `sudo groupadd docker` probieren - haben wie aber nicht gemacht.
 
 # keine Fehler
 solche Einträge mit der Mongo-DB sind normal:
