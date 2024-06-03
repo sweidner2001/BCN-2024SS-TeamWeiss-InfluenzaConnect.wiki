@@ -8,10 +8,11 @@ Falls eine Fehlermeldung in einer Form kommt "Python-Skript konnte unter <Pfad> 
 ## WSL installieren
 
 1. `wsl --install` in Powershell ausgeführt\
-in der WSL-Bash dann:
-1. phyton installiert
-1. pip installiert
-1. venv von Python installiert
+Fehler der Form: _Failing command: /mnt/c/Users/sebas/Documents/Projekte/BCN-2024SS-TeamWeiss-InfluenzaConnect/backend/bin/python3_ - können wie folgt in der WSL-Shell (also direkt die Bash-Shell von Ubuntu) behoben werden:
+1. phyton installiert 
+1. pip installiert `sudo apt install python3-pip`
+1. venv von Python installiert `apt install python3.10-venv` 
+1. Befehl zur Kontrolle: `python3 -m venv --help`
 
 ## Mögliche auftretende Fehler:
 1. Damit der Befehl `wsl bash setup_devenv.sh` überhaupt funktioniert: [Mounting File System: Windows - WSL](https://superuser.com/questions/1682777/win-wsl-2-an-error-occurred-mounting-one-of-your-file-systems-dmesg-er)
@@ -29,6 +30,7 @@ in der WSL-Bash dann:
 1. Docker Desktop muss evtl. gestartet sein, damit das Projekt-Setup funktioniert
 1. In Docker Desktop muss WSL aktiviert sein / auf Ubuntu gesetzt sein
 ![image](https://github.com/sweidner2001/BCN-2024SS-TeamWeiss-InfluenzaConnect/assets/67543723/e80cd17f-16de-4c32-941e-f2e84d89ed5c)
+1. evtl. kann man noch `sudo groupadd docker` probieren - haben wie aber nicht gemacht.
 
 # keine Fehler
 solche Einträge mit der Mongo-DB sind normal:
