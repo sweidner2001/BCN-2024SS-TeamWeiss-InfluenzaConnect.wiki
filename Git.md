@@ -24,6 +24,9 @@ Hier kann man die hinterlegte Email, sowie den Namen rauslesen.
 ## Weitere Hinweise
 ![image](https://github.com/sweidner2001/BCN-2024SS-TeamWeiss-InfluenzaConnect/assets/67543723/9dd3dd70-649f-47c5-8783-600c13d815ce)
 
+## Git merge
+![image](https://github.com/sweidner2001/BCN-2024SS-TeamWeiss-InfluenzaConnect/assets/67543723/678ff182-3112-43c2-8975-e57284068132)
+
 
 # Troubleshooting
 [Oh Shit Git](https://ohshitgit.com/en)
