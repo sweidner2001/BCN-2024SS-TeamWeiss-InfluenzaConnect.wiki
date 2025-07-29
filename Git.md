@@ -14,7 +14,7 @@ Folgenden Befehl in die PowerShell/Bash eingeben:
 Die Ausgabe sollte in etwa so aussehen:
 ```PowerShell
 commit e695ef2388db04296b3b8400f16bef640814b159 (HEAD -> main, origin/main, origin/HEAD)
-Author: Sebastian Weidner <s.weidner@oth-aw.de>
+Author: Sebastian Weidner <xxxx@oth-aw.de>
 Date:   Mon Jun 3 19:27:39 2024 +0200
 ```
 
